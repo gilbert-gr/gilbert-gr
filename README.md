@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Gilbert 👋
 
-<!--
-**gilbert-gr/gilbert-gr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Software Developer from Italy, passionate about backend development and building practical software solutions.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 💻 Software Developer
+* 🌐 Full-Stack Web Developer (Node.js, Express, PostgreSQL)
+* 📚 Continuously learning new technologies and improving my software development skills
+* 🌍 Languages: Italian (Native), English (B2), French (B2+), German (B1)
+
+## Technical Skills
+
+* Python
+* JavaScript (ES6)
+* Flask
+* Node.js
+* Express.js
+* PostgreSQL
+* REST APIs
+* HTML5
+* CSS3
+* Bootstrap
+* Git
+
+## Featured Projects
+
+📖 **[Book Notes](https://github.com/gilbert-gr/Book-Notes-Project)** – Full-stack CRUD application built with Node.js, Express and PostgreSQL for managing a personal book collection.
+
+📝 **[Recipe Web App](https://github.com/gilbert-gr/recipe-web-app)** – Web application built with Flask and PostgreSQL that integrates a recipe API to search and manage recipes.
+
+🐍 **[Python Voice Assistant](https://github.com/gilbert-gr/multilingual-voice-assistant)** – Multilingual voice assistant built in Python that integrates multiple APIs for voice interaction and task automation.
+
+## Contact
+
+* 📧 [sgil.grange@gmail.com](mailto:sgil.grange@gmail.com)
