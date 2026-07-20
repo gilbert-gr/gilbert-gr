@@ -25,6 +25,8 @@ Junior Software Developer from Italy, passionate about backend development and b
 
 ## Featured Projects
 
+☄️ **[Asteroids Monitoring](https://github.com/gilbert-gr/asteroids-monitoring)** – Full-stack web application built with Next.js and FastAPI that monitors near-Earth asteroids using NASA's NeoWs API. Features include asteroid filtering, sorting, responsive design, error handling, and deployment with Railway and Vercel.
+
 📖 **[Book Notes](https://github.com/gilbert-gr/Book-Notes-Project)** – Full-stack CRUD application built with Node.js, Express and PostgreSQL for managing a personal book collection.
 
 📝 **[Recipe Web App](https://github.com/gilbert-gr/recipe-web-app)** – Web application built with Flask and PostgreSQL that integrates a recipe API to search and manage recipes.
